@@ -1,2 +1,2 @@
 Welcome to the spring-boot-crud-collection wiki!
-[[images/Container.png]]
+[[feature/dfghjk/images/Container.png]]
